@@ -1,11 +1,11 @@
-# SeedProof
+# ranking-emprendimientos
 
 Ranking diario de emprendimientos basados en IA, con la fuente de cada línea a
 la vista y una **segunda validación** de que realmente son lo que dicen ser.
-Hermano de [GreenProof](https://github.com/gonzalodiascenzi/greenproof)
+Hermano de [threat-intel-bulletins](https://github.com/gonzalodiascenzi/threat-intel-bulletins)
 (ciberseguridad): misma regla — **nada inventado, nada de relleno**.
 
-## El ciclo diario (`seedproof-daily.yml`)
+## El ciclo diario (`ciclo-diario.yml`)
 
 Corre todos los días, en este orden. Solo commitea si algún paso tuvo cambios;
 si no, termina en verde sin commit.
@@ -72,7 +72,7 @@ ejemplo, si el emprendimiento seguía vivo 12 meses después), se puede entrenar
 un modelo simple y compararlo contra la rúbrica. Una red neuronal solo tendría
 sentido con texto (embeddings) y muchos más casos.
 
-## Boletín semanal (`seedproof-bulletin.yml`)
+## Boletín semanal (`boletin-semanal.yml`)
 
 Una oración por caso redactada por un modelo, a partir de hechos curados con
 fuente. Un validador rechaza el boletín entero si el texto trae una cifra, URL o

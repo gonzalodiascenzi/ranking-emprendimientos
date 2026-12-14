@@ -1,6 +1,6 @@
-# Configuración de SeedProof.
+# Configuración de ranking-emprendimientos.
 # Emprendimientos basados en deep research, con fuente por línea y
-# validación automática diaria. Hermano de GreenProof (ciberseguridad).
+# validación automática diaria. Hermano de threat-intel-bulletins (ciberseguridad).
 
 cases_file: data/cases.json
 
