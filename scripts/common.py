@@ -1,4 +1,4 @@
-"""Utilidades compartidas de SeedProof (sin dependencias del repo hermano)."""
+"""Utilidades compartidas de ranking-emprendimientos (sin dependencias del repo hermano)."""
 import json
 import os
 import re
@@ -23,7 +23,7 @@ BANNED_WORDS = [
     "fraude", "farsa", "humo",
 ]
 
-USER_AGENT = "seedproof-bot/1.0 (+https://github.com/gonzalodiascenzi/seedproof)"
+USER_AGENT = "ranking-bot/1.0 (+https://github.com/gonzalodiascenzi/ranking-emprendimientos)"
 
 
 def load_config():

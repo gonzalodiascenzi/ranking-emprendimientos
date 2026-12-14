@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Ranking diario de SeedProof — determinístico, sin IA.
+Ranking diario de ranking-emprendimientos — determinístico, sin IA.
 
 Reglas:
   - Solo entran al ranking los casos cuyo ai_check (data/ai_checks.json, escrito

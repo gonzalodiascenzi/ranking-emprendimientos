@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Boletín semanal de SeedProof.
+Boletín semanal de ranking-emprendimientos.
 
 1. Los HECHOS salen de la cola curada data/cases.json: cada hecho tiene su
    texto y su URL fuente. Nada se investiga acá.

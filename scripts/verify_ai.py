@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Segunda validación de SeedProof: ¿el emprendimiento REALMENTE es lo que se
+Segunda validación de ranking-emprendimientos: ¿el emprendimiento REALMENTE es lo que se
 afirma (basado en IA / construido con IA)?
 
 Un modelo con búsqueda web investiga cada caso y devuelve un veredicto con
