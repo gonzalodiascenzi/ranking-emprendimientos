@@ -1,4 +1,4 @@
-name: SeedProof — ciclo diario (validar fuentes, verificar IA, rankear)
+name: ranking-emprendimientos — ciclo diario (validar fuentes, verificar IA, rankear)
 
 # Un solo ciclo, en este orden:
 #   1. validate_sources.py  — abre cada fuente citada y compara con ayer (sin IA)
@@ -21,7 +21,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: seedproof-daily
+  group: ciclo-diario
   cancel-in-progress: false
 
 jobs:
@@ -70,7 +70,7 @@ jobs:
         if: steps.run.outputs.changed == 'true'
         run: |
           set -euo pipefail
-          git config user.name "seedproof-bot"
+          git config user.name "ranking-bot"
           git config user.email "88945030+gonzalodiascenzi@users.noreply.github.com"
           git add -A
           git commit -m "Ciclo diario: validación de fuentes, verificación de IA y ranking"
