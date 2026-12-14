@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-10 08:43 UTC",
   "ranking_date": "2026-12-09",
-  "repo_url": "https://github.com/gonzalodiascenzi/seedproof",
+  "repo_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos",
   "podium_size": 3,
   "repechaje_size": 7,
   "ranked": [
@@ -65,7 +65,7 @@
           "label": "TechCrunch"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/12-lovable.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/12-lovable.md"
     },
     {
       "id": "aaru",
@@ -732,7 +732,7 @@
           "label": "Indie Hackers"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/01-enrichlead.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/01-enrichlead.md"
     },
     {
       "id": "moltbook",
@@ -791,7 +791,7 @@
           "label": "The Next Web"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/02-moltbook.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/02-moltbook.md"
     },
     {
       "id": "fly-pieter",
@@ -841,7 +841,7 @@
           "label": "404 Media"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/03-fly-pieter.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/03-fly-pieter.md"
     },
     {
       "id": "photo-ai",
@@ -895,7 +895,7 @@
           "label": "Indie Hackers"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/04-photo-ai.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/04-photo-ai.md"
     },
     {
       "id": "chatbase",
@@ -951,7 +951,7 @@
           "label": "Supabase (caso de cliente)"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/05-chatbase.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/05-chatbase.md"
     },
     {
       "id": "base44",
@@ -1002,7 +1002,7 @@
           "label": "Wix (comunicado)"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/06-base44.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/06-base44.md"
     },
     {
       "id": "cal-ai",
@@ -1047,7 +1047,7 @@
           "label": "TechCrunch"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/07-cal-ai.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/07-cal-ai.md"
     },
     {
       "id": "medvi",
@@ -1099,7 +1099,7 @@
           "label": "Techdirt"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/08-medvi.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/08-medvi.md"
     },
     {
       "id": "polsia",
@@ -1156,7 +1156,7 @@
           "label": "36Kr"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/09-polsia.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/09-polsia.md"
     },
     {
       "id": "cluely",
@@ -1203,7 +1203,7 @@
           "label": "TechCrunch"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/10-cluely.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/10-cluely.md"
     },
     {
       "id": "project-vend",
@@ -1261,7 +1261,7 @@
           "label": "The Decoder"
         }
       ],
-      "ficha_url": "https://github.com/gonzalodiascenzi/seedproof/blob/main/casos/11-project-vend.md"
+      "ficha_url": "https://github.com/gonzalodiascenzi/ranking-emprendimientos/blob/main/casos/11-project-vend.md"
     },
     {
       "id": "fliki",

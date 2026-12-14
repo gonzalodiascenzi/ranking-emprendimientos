@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Validación diaria de fuentes de SeedProof — sin IA.
+Validación diaria de fuentes de ranking-emprendimientos — sin IA.
 
 Para cada URL citada en data/cases.json:
   - la abre y registra si responde (up), si no responde o da error (down) o

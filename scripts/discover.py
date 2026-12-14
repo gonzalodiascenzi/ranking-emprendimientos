@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Descubrimiento de candidatos para SeedProof.
+Descubrimiento de candidatos para ranking-emprendimientos.
 
 Un modelo con búsqueda web propone emprendimientos basados en IA que todavía
 no están en data/cases.json. Pero NO se cree nada sin comprobarlo: el script

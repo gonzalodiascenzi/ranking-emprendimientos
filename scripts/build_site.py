@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common
 import rank as rk
 
-REPO_URL = "https://github.com/gonzalodiascenzi/seedproof"
+REPO_URL = "https://github.com/gonzalodiascenzi/ranking-emprendimientos"
 
 
 def ficha_links(root):
